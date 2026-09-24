@@ -575,6 +575,7 @@ texture = ExtResource("4_4jn5r")
 3:0/animation_frame_3/duration = 1.0
 3:0/animation_frame_4/duration = 1.0
 3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:1/animation_separation = Vector2i(3, 0)
 3:1/animation_frame_0/duration = 1.0
 3:1/animation_frame_1/duration = 1.0
@@ -582,6 +583,7 @@ texture = ExtResource("4_4jn5r")
 3:1/animation_frame_3/duration = 1.0
 3:1/animation_frame_4/duration = 1.0
 3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:2/animation_separation = Vector2i(3, 0)
 3:2/animation_frame_0/duration = 1.0
 3:2/animation_frame_1/duration = 1.0
@@ -589,6 +591,7 @@ texture = ExtResource("4_4jn5r")
 3:2/animation_frame_3/duration = 1.0
 3:2/animation_frame_4/duration = 1.0
 3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSet" id="TileSet_w1ihk"]
 physics_layer_0/collision_layer = 4

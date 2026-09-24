@@ -4,16 +4,22 @@
 [ext_resource type="FontFile" uid="uid://dwf66heuds860" path="res://Menus e UI/Assets/Jersey15-Regular.ttf" id="1_lij4c"]
 [ext_resource type="Texture2D" uid="uid://c4w8ysipbhjfh" path="res://Assets/A-Seta.png" id="2_jrgri"]
 [ext_resource type="Texture2D" uid="uid://8k4r2wkjbi7j" path="res://Assets/Seta_esquerda-seta.png" id="3_e6n8u"]
+[ext_resource type="Texture2D" uid="uid://djr7eg7tw2aoh" path="res://Assets/Keyboard.png" id="3_nahue"]
+[ext_resource type="Texture2D" uid="uid://b1of6g1eltpoj" path="res://Assets/Controller.png" id="4_2br2y"]
 [ext_resource type="Texture2D" uid="uid://isjygevx4pox" path="res://Assets/D-Seta.png" id="4_yb3pq"]
+[ext_resource type="Texture2D" uid="uid://dwn8wwxnt227f" path="res://Assets/ANALOG-ESQ.png" id="5_n2g17"]
 [ext_resource type="Texture2D" uid="uid://bix5aiygqkvjy" path="res://Assets/Seta_direita-Seta.png" id="5_nahue"]
 [ext_resource type="Texture2D" uid="uid://b16xhan0a5mxg" path="res://Assets/W-Seta.png" id="6_2br2y"]
 [ext_resource type="Texture2D" uid="uid://ys0x2smkuhfn" path="res://Assets/S-Seta.png" id="7_n2g17"]
+[ext_resource type="Texture2D" uid="uid://csxpfx68n23bc" path="res://Assets/ANALOG-DIR.png" id="7_wi2gq"]
 [ext_resource type="Texture2D" uid="uid://whf3gjvafra2" path="res://Assets/Seta_baixo-Seta.png" id="8_wi2gq"]
 [ext_resource type="Texture2D" uid="uid://clfx07chdngu5" path="res://Assets/J-Seta.png" id="9_vihkx"]
 [ext_resource type="Texture2D" uid="uid://kkfbq1avg6i" path="res://Assets/Z-Seta.png" id="10_vd10n"]
+[ext_resource type="Texture2D" uid="uid://c8h4cuhkatif3" path="res://Assets/ANALOG-BAIX.png" id="14_vihkx"]
+[ext_resource type="Texture2D" uid="uid://d3uksulqk71ey" path="res://Assets/X-Controle.png" id="17_vd10n"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jrgri"]
-bg_color = Color(0, 0, 0, 0.47058824)
+bg_color = Color(1, 0, 0, 0.47058824)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
@@ -23,19 +29,19 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bt4y3"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_nahue"]
 atlas = ExtResource("2_jrgri")
 region = Rect2(0, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_s08d3"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_2br2y"]
 atlas = ExtResource("2_jrgri")
 region = Rect2(16, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_v1glb"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_n2g17"]
 atlas = ExtResource("2_jrgri")
 region = Rect2(32, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_an8sy"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_wi2gq"]
 atlas = ExtResource("2_jrgri")
 region = Rect2(48, 0, 16, 16)
 
@@ -43,16 +49,16 @@ region = Rect2(48, 0, 16, 16)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_bt4y3")
+"texture": SubResource("AtlasTexture_nahue")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_s08d3")
+"texture": SubResource("AtlasTexture_2br2y")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_v1glb")
+"texture": SubResource("AtlasTexture_n2g17")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_an8sy")
+"texture": SubResource("AtlasTexture_wi2gq")
 }],
 "loop": 1,
 "name": &"default",
@@ -95,19 +101,19 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_88vd0"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_vihkx"]
 atlas = ExtResource("4_yb3pq")
 region = Rect2(0, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_p0f5v"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_vd10n"]
 atlas = ExtResource("4_yb3pq")
 region = Rect2(16, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_jerfm"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_bt4y3"]
 atlas = ExtResource("4_yb3pq")
 region = Rect2(32, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_yl7xm"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_s08d3"]
 atlas = ExtResource("4_yb3pq")
 region = Rect2(48, 0, 16, 16)
 
@@ -115,16 +121,16 @@ region = Rect2(48, 0, 16, 16)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_88vd0")
+"texture": SubResource("AtlasTexture_vihkx")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_p0f5v")
+"texture": SubResource("AtlasTexture_vd10n")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_jerfm")
+"texture": SubResource("AtlasTexture_bt4y3")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_yl7xm")
+"texture": SubResource("AtlasTexture_s08d3")
 }],
 "loop": 1,
 "name": &"default",
@@ -167,6 +173,78 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1glb"]
+atlas = ExtResource("5_n2g17")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_an8sy"]
+atlas = ExtResource("5_n2g17")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88vd0"]
+atlas = ExtResource("5_n2g17")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0f5v"]
+atlas = ExtResource("5_n2g17")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gdrsp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1glb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_an8sy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88vd0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0f5v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jerfm"]
+atlas = ExtResource("7_wi2gq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yl7xm"]
+atlas = ExtResource("7_wi2gq")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g42kp"]
+atlas = ExtResource("7_wi2gq")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4s33w"]
+atlas = ExtResource("7_wi2gq")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bspta"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jerfm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yl7xm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g42kp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4s33w")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_gdm5v"]
 atlas = ExtResource("6_2br2y")
 region = Rect2(0, 0, 16, 16)
@@ -197,6 +275,42 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_kof17")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5xtxc"]
+atlas = ExtResource("2_jrgri")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1dsqt"]
+atlas = ExtResource("2_jrgri")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5y1pm"]
+atlas = ExtResource("2_jrgri")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8t26b"]
+atlas = ExtResource("2_jrgri")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gp8g6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5xtxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1dsqt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y1pm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8t26b")
 }],
 "loop": 1,
 "name": &"default",
@@ -275,6 +389,42 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_khdgf"]
+atlas = ExtResource("14_vihkx")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqmtf"]
+atlas = ExtResource("14_vihkx")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_at5xd"]
+atlas = ExtResource("14_vihkx")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tnbcn"]
+atlas = ExtResource("14_vihkx")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kafru"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khdgf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqmtf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_at5xd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tnbcn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_ouxjb"]
 atlas = ExtResource("9_vihkx")
 region = Rect2(0, 0, 16, 16)
@@ -347,11 +497,48 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_pn2sf"]
+atlas = ExtResource("17_vd10n")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jefgo"]
+atlas = ExtResource("17_vd10n")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwd5e"]
+atlas = ExtResource("17_vd10n")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yscd6"]
+atlas = ExtResource("17_vd10n")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oy22w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pn2sf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jefgo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwd5e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yscd6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="TutorialControles" type="CanvasLayer" unique_id=316437117]
 script = ExtResource("1_e6n8u")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1566317424]
 texture_filter = 1
+custom_minimum_size = Vector2(0, 200)
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -365,11 +552,41 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_jrgri")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer" unique_id=1666318016]
 layout_mode = 2
-theme_override_constants/separation = 15
+theme_override_constants/separation = 40
+
+[node name="GrupoControles" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=160951505]
+custom_minimum_size = Vector2(130, 0)
+layout_mode = 2
+theme_override_constants/separation = 60
+
+[node name="LabelTipo" type="Label" parent="PanelContainer/HBoxContainer/GrupoControles" unique_id=1459498899]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_lij4c")
+theme_override_font_sizes/font_size = 32
+text = "Tipo"
+horizontal_alignment = 1
+
+[node name="Teclado" type="Control" parent="PanelContainer/HBoxContainer/GrupoControles" unique_id=216976557]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="PanelContainer/HBoxContainer/GrupoControles/Teclado" unique_id=705880579]
+scale = Vector2(2, 2)
+texture = ExtResource("3_nahue")
+
+[node name="Controle" type="Control" parent="PanelContainer/HBoxContainer/GrupoControles" unique_id=322202978]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[node name="Sprite2D" type="Sprite2D" parent="PanelContainer/HBoxContainer/GrupoControles/Controle" unique_id=396511299]
+scale = Vector2(2, 2)
+texture = ExtResource("4_2br2y")
 
 [node name="GrupoMovimento" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=1680252114]
 layout_mode = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = 25
 
 [node name="LabelMovimento" type="Label" parent="PanelContainer/HBoxContainer/GrupoMovimento" unique_id=1434466501]
 layout_mode = 2
@@ -379,57 +596,111 @@ theme_override_font_sizes/font_size = 32
 text = "Mover"
 horizontal_alignment = 1
 
-[node name="TeclasMovimento" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento" unique_id=538975920]
+[node name="TeclasMovimento" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento" unique_id=1455554903]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="ColunaEsquerda" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento" unique_id=1643327471]
+[node name="ColunaEsquerda" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento" unique_id=995742767]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="ControlA" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda" unique_id=804548775]
+[node name="ControlA" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda" unique_id=770885629]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaA" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda/ControlA" unique_id=304010346]
+[node name="SpriteTeclaA" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda/ControlA" unique_id=685586024]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_ylgvm")
 
-[node name="ControlSetaEsq" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda" unique_id=567355221]
+[node name="ControlSetaEsq" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda" unique_id=1122065058]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaSetaEsq" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda/ControlSetaEsq" unique_id=786517411]
+[node name="SpriteTeclaSetaEsq" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaEsquerda/ControlSetaEsq" unique_id=246086550]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_m1w0d")
 
-[node name="ColunaDireita" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento" unique_id=2045660890]
+[node name="ColunaDireita" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento" unique_id=342487203]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="ControlD" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita" unique_id=110753722]
+[node name="ControlD" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita" unique_id=1902543559]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaD" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita/ControlD" unique_id=381531838]
+[node name="SpriteTeclaD" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita/ControlD" unique_id=2141153356]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_rj7i2")
 
-[node name="ControlSetaDir" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita" unique_id=1499635942]
+[node name="ControlSetaDir" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita" unique_id=1469556349]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteSetaDir" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita/ControlSetaDir" unique_id=828254197]
+[node name="SpriteSetaDir" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/TeclasMovimento/ColunaDireita/ControlSetaDir" unique_id=1192713959]
+texture_filter = 1
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_tyvx8")
+
+[node name="ControleMovimento" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento" unique_id=538975920]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="ColunaEsquerda" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento" unique_id=1643327471]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="ControlA" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaEsquerda" unique_id=804548775]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SpriteAnalogEsq" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaEsquerda/ControlA" unique_id=1777028837]
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_gdrsp")
+
+[node name="ControlSetaEsq" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaEsquerda" unique_id=567355221]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SpriteTeclaSetaEsq" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaEsquerda/ControlSetaEsq" unique_id=786517411]
+texture_filter = 1
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_m1w0d")
+
+[node name="ColunaDireita" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento" unique_id=2045660890]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="ControlD" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaDireita" unique_id=110753722]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SpriteAnalogDir" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaDireita/ControlD" unique_id=149782428]
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_bspta")
+
+[node name="ControlSetaDir" type="Control" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaDireita" unique_id=1499635942]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SpriteSetaDir" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoMovimento/ControleMovimento/ColunaDireita/ControlSetaDir" unique_id=828254197]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
@@ -437,7 +708,7 @@ sprite_frames = SubResource("SpriteFrames_tyvx8")
 
 [node name="GrupoPulo" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=241038414]
 layout_mode = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = 35
 
 [node name="LabelPulo" type="Label" parent="PanelContainer/HBoxContainer/GrupoPulo" unique_id=1871688920]
 layout_mode = 2
@@ -458,9 +729,22 @@ position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 
+[node name="ControleA" type="Control" parent="PanelContainer/HBoxContainer/GrupoPulo" unique_id=145343859]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 25)
+
+[node name="ControlePulo" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoPulo/ControleA" unique_id=1015217038]
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_gp8g6")
+
 [node name="GrupoDescer" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=1511018925]
 layout_mode = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = 20
 
 [node name="LabelDescer" type="Label" parent="PanelContainer/HBoxContainer/GrupoDescer" unique_id=1935011843]
 layout_mode = 2
@@ -469,23 +753,52 @@ theme_override_font_sizes/font_size = 32
 text = "Descer"
 horizontal_alignment = 1
 
-[node name="ControlS" type="Control" parent="PanelContainer/HBoxContainer/GrupoDescer" unique_id=822423169]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoDescer" unique_id=987667161]
+layout_mode = 2
+
+[node name="ControlS" type="Control" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer" unique_id=822423169]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaS" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoDescer/ControlS" unique_id=1489794383]
+[node name="SpriteTeclaS" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer/ControlS" unique_id=1489794383]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_w7tls")
 
-[node name="ControlSetaBaixo" type="Control" parent="PanelContainer/HBoxContainer/GrupoDescer" unique_id=1946268542]
+[node name="ControlSetaBaixo" type="Control" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer" unique_id=1946268542]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaSetaBaixo" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoDescer/ControlSetaBaixo" unique_id=860132685]
+[node name="SpriteTeclaSetaBaixo" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer/ControlSetaBaixo" unique_id=860132685]
+texture_filter = 1
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_5tp2n")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoDescer" unique_id=1969717631]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 5)
+
+[node name="ControlSetaBaixo" type="Control" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer2" unique_id=1659035997]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer2/ControlSetaBaixo" unique_id=475868152]
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_kafru")
+
+[node name="ControlSetaBaixo2" type="Control" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer2" unique_id=1250253156]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SpriteTeclaSetaBaixo" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoDescer/VBoxContainer2/ControlSetaBaixo2" unique_id=2145639658]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
@@ -493,7 +806,7 @@ sprite_frames = SubResource("SpriteFrames_5tp2n")
 
 [node name="GrupoTroca" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=863303830]
 layout_mode = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = 20
 
 [node name="LabelTroca" type="Label" parent="PanelContainer/HBoxContainer/GrupoTroca" unique_id=1367090723]
 layout_mode = 2
@@ -502,24 +815,42 @@ theme_override_font_sizes/font_size = 32
 text = "Trocar dimensão"
 horizontal_alignment = 1
 
-[node name="ControlJ" type="Control" parent="PanelContainer/HBoxContainer/GrupoTroca" unique_id=1794498812]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoTroca" unique_id=217590000]
+layout_mode = 2
+
+[node name="ControlJ" type="Control" parent="PanelContainer/HBoxContainer/GrupoTroca/VBoxContainer" unique_id=1794498812]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaJ" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoTroca/ControlJ" unique_id=1794723581]
+[node name="SpriteTeclaJ" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoTroca/VBoxContainer/ControlJ" unique_id=1794723581]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_qy08n")
 
-[node name="ControlZ" type="Control" parent="PanelContainer/HBoxContainer/GrupoTroca" unique_id=508544496]
+[node name="ControlZ" type="Control" parent="PanelContainer/HBoxContainer/GrupoTroca/VBoxContainer" unique_id=508544496]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="SpriteTeclaZ" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoTroca/ControlZ" unique_id=1714834709]
+[node name="SpriteTeclaZ" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoTroca/VBoxContainer/ControlZ" unique_id=1714834709]
 texture_filter = 1
 position = Vector2(16, 16)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_spd5u")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GrupoTroca" unique_id=336926529]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 20)
+
+[node name="ControleX" type="Control" parent="PanelContainer/HBoxContainer/GrupoTroca/VBoxContainer2" unique_id=1427746340]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PanelContainer/HBoxContainer/GrupoTroca/VBoxContainer2/ControleX" unique_id=1839227137]
+position = Vector2(16, 16)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_oy22w")

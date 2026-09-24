@@ -39,7 +39,7 @@ func _ready() -> void:
 		mao_dir.posicao_origem = marker_dir
 		mao_dir.nome_animacao = "MaoDireita"
 	
-	if sprite_boss.animation != "default":
+	if sprite_boss.animation != "":
 		sprite_boss.play("default")
 
 	if timer_ataque:

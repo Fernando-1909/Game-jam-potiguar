@@ -82,6 +82,7 @@ margem_esquerda_pixels = 30.0
 [node name="SpriteBoss" type="AnimatedSprite2D" parent="." unique_id=1824576613]
 scale = Vector2(3.75, 3)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
+frame_progress = 0.71767664
 
 [node name="CameraBoss" type="Camera2D" parent="." unique_id=614757028]
 zoom = Vector2(2.3, 2.3)
