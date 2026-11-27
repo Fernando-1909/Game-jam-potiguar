@@ -19,7 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://cwx01vyslvke6" path="res://Cenas do jogo/gatilho_final.tscn" id="17_70htu"]
 [ext_resource type="Script" uid="uid://bpg0wdp02nst5" path="res://Cenas do jogo/rich_text_label.gd" id="18_jxgdp"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c43i4"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jxgdp"]
 texture = ExtResource("3_f64ho")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -30,7 +30,7 @@ texture = ExtResource("3_f64ho")
 3:0/0 = 0
 4:0/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7v7xm"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r6mcl"]
 texture = ExtResource("3_fytks")
 0:0/0 = 0
 1:0/0 = 0
@@ -86,7 +86,7 @@ texture = ExtResource("3_fytks")
 3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 8:1/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7wjcc"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8g316"]
 texture = ExtResource("4_4jn5r")
 0:0/animation_separation = Vector2i(3, 0)
 0:0/animation_speed = 7.0
@@ -170,7 +170,7 @@ texture = ExtResource("4_4jn5r")
 0:2/0 = 0
 0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r1bcs"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_svvyt"]
 texture = ExtResource("4_7v7xm")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -241,12 +241,12 @@ texture = ExtResource("4_7v7xm")
 
 [sub_resource type="TileSet" id="TileSet_yopmv"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_c43i4")
-sources/1 = SubResource("TileSetAtlasSource_7v7xm")
-sources/3 = SubResource("TileSetAtlasSource_r1bcs")
-sources/2 = SubResource("TileSetAtlasSource_7wjcc")
+sources/0 = SubResource("TileSetAtlasSource_jxgdp")
+sources/1 = SubResource("TileSetAtlasSource_r6mcl")
+sources/3 = SubResource("TileSetAtlasSource_svvyt")
+sources/2 = SubResource("TileSetAtlasSource_8g316")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7ptt1"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wd5tw"]
 texture = ExtResource("3_f64ho")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -257,7 +257,7 @@ texture = ExtResource("3_f64ho")
 3:0/0 = 0
 4:0/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f3ovh"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4hive"]
 texture = ExtResource("3_fytks")
 5:1/0 = 0
 5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.13675, -8, -3.956891)
@@ -303,7 +303,7 @@ texture = ExtResource("3_fytks")
 1:0/0 = 0
 0:0/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4jn5r"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oph6p"]
 texture = ExtResource("4_4jn5r")
 0:0/animation_separation = Vector2i(3, 0)
 0:0/animation_speed = 7.0
@@ -387,7 +387,7 @@ texture = ExtResource("4_4jn5r")
 1:1/0 = 0
 1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wf4bf"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4b6xb"]
 texture = ExtResource("4_4jn5r")
 0:3/animation_separation = Vector2i(3, 0)
 0:3/animation_speed = 7.0
@@ -399,7 +399,7 @@ texture = ExtResource("4_4jn5r")
 0:3/0 = 0
 0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7mfhq"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v4o6u"]
 texture = ExtResource("4_4jn5r")
 3:0/animation_separation = Vector2i(3, 0)
 3:0/animation_speed = 7.0
@@ -429,7 +429,7 @@ texture = ExtResource("4_4jn5r")
 3:2/0 = 0
 3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_blfro"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qt1u"]
 texture = ExtResource("4_7v7xm")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -498,19 +498,19 @@ texture = ExtResource("4_7v7xm")
 
 [sub_resource type="TileSet" id="TileSet_rs0my"]
 physics_layer_0/collision_layer = 2
-sources/0 = SubResource("TileSetAtlasSource_7ptt1")
-sources/3 = SubResource("TileSetAtlasSource_4jn5r")
-sources/4 = SubResource("TileSetAtlasSource_wf4bf")
-sources/5 = SubResource("TileSetAtlasSource_7mfhq")
-sources/6 = SubResource("TileSetAtlasSource_blfro")
-sources/1 = SubResource("TileSetAtlasSource_f3ovh")
+sources/0 = SubResource("TileSetAtlasSource_wd5tw")
+sources/3 = SubResource("TileSetAtlasSource_oph6p")
+sources/4 = SubResource("TileSetAtlasSource_4b6xb")
+sources/5 = SubResource("TileSetAtlasSource_v4o6u")
+sources/6 = SubResource("TileSetAtlasSource_3qt1u")
+sources/1 = SubResource("TileSetAtlasSource_4hive")
 
 [sub_resource type="TileSet" id="TileSet_f64ho"]
 physics_layer_0/collision_layer = 2
 custom_data_layer_0/name = "causa_dano"
 custom_data_layer_0/type = 1
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gu7o8"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eynt3"]
 texture = ExtResource("3_fytks")
 0:0/0 = 0
 1:0/0 = 0
@@ -566,7 +566,7 @@ texture = ExtResource("3_fytks")
 7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -4.13675, -8, -4.4964676)
 7:1/0/physics_layer_0/polygon_0/one_way = true
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yjn6w"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_av4h3"]
 texture = ExtResource("4_4jn5r")
 3:0/animation_separation = Vector2i(3, 0)
 3:0/animation_frame_0/duration = 1.0
@@ -595,10 +595,10 @@ texture = ExtResource("4_4jn5r")
 
 [sub_resource type="TileSet" id="TileSet_w1ihk"]
 physics_layer_0/collision_layer = 4
-sources/0 = SubResource("TileSetAtlasSource_gu7o8")
-sources/1 = SubResource("TileSetAtlasSource_yjn6w")
+sources/0 = SubResource("TileSetAtlasSource_eynt3")
+sources/1 = SubResource("TileSetAtlasSource_av4h3")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f64ho"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x1v8a"]
 texture = ExtResource("3_fytks")
 2:0/0 = 0
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.1360455, -0.26115417, 4.9619427, -0.78346443, 8, 8, -8, 8)
@@ -616,7 +616,7 @@ texture = ExtResource("3_fytks")
 physics_layer_0/collision_layer = 4
 custom_data_layer_0/name = "causa_dano"
 custom_data_layer_0/type = 1
-sources/0 = SubResource("TileSetAtlasSource_f64ho")
+sources/0 = SubResource("TileSetAtlasSource_x1v8a")
 
 [node name="Fase1" type="Node2D" unique_id=1038904787]
 script = ExtResource("1_w1ihk")
