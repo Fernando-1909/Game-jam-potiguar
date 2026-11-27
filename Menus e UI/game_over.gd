@@ -4,9 +4,9 @@ extends CanvasLayer
 @export_file("*.tscn") var cena_menu_inicial: String = "res://menu.tscn"
 
 func _ready() -> void:
-	# Garante que este nó continue processando inputs durante a pausa
+	# Permite que o Game Over continue processando durante a pausa.
 	process_mode = Node.PROCESS_MODE_ALWAYS
-	# Garante que fique oculto ao iniciar o jogo
+	add_to_group("game_over")
 	hide()
 
 func game_over() -> void:
@@ -14,6 +14,8 @@ func game_over() -> void:
 	get_tree().paused = true
 
 func _on_reiniciar_pressed() -> void:
+	# A variável Global.fase_atual não é alterada aqui.
+	# Assim, reload_current_scene() recarrega a fase em que o jogador morreu.
 	get_tree().paused = false
 	get_tree().reload_current_scene()
 
