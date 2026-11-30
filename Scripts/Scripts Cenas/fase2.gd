@@ -19,6 +19,8 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("Sair"):
+		Global.pulo_duplo_liberado = false
+		Global.dash_liberado = false
 		get_tree().change_scene_to_file("res://Menus e UI/menu_principal.tscn")
 
 func alternar_estado() -> void:

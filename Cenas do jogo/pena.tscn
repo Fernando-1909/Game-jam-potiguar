@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cx603qhx2uojs"]
+
+[ext_resource type="Script" uid="uid://cjrf22b7brlhm" path="res://Scripts/Scripts Mecanicas/pena.gd" id="1_31jxy"]
+[ext_resource type="Texture2D" uid="uid://bja86mipmp37p" path="res://Assets/penaup.png" id="1_fc51w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+
+[node name="Pena" type="Area2D" unique_id=160741133]
+script = ExtResource("1_31jxy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1153600406]
+texture = ExtResource("1_fc51w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1224263603]
+shape = SubResource("CircleShape2D_g4v7s")

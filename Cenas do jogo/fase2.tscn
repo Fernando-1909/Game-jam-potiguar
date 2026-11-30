@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://contijo0ku757" path="res://Assets/Bg3.png" id="9_frw52"]
 [ext_resource type="Texture2D" uid="uid://c3ktjdbi6ii0o" path="res://Assets/Bg4.png" id="10_s4g3y"]
 [ext_resource type="PackedScene" uid="uid://cwx01vyslvke6" path="res://Cenas do jogo/gatilho_final.tscn" id="11_svxd8"]
-[ext_resource type="Texture2D" uid="uid://bja86mipmp37p" path="res://Assets/penaup.png" id="12_frw52"]
+[ext_resource type="PackedScene" uid="uid://cx603qhx2uojs" path="res://Cenas do jogo/pena.tscn" id="12_frw52"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gejc7"]
 texture = ExtResource("3_nteef")
@@ -612,9 +612,6 @@ custom_data_layer_0/name = "causa_dano"
 custom_data_layer_0/type = 1
 sources/0 = SubResource("TileSetAtlasSource_e6kbt")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(12, 16)
-
 [node name="Fase2" type="Node2D" unique_id=185182377]
 script = ExtResource("1_a53st")
 
@@ -689,12 +686,5 @@ centered = false
 position = Vector2(1614, -1175)
 cena_final = "uid://csin876vb7jn8"
 
-[node name="Penaup" type="Sprite2D" parent="." unique_id=146411765]
-position = Vector2(1510, 121)
-texture = ExtResource("12_frw52")
-
-[node name="Area2D" type="Area2D" parent="Penaup" unique_id=837883424]
-
-[node name="PenaCollision" type="CollisionShape2D" parent="Penaup/Area2D" unique_id=1512962632]
-visible = false
-shape = SubResource("RectangleShape2D_g4v7s")
+[node name="Pena" parent="." unique_id=160741133 instance=ExtResource("12_frw52")]
+position = Vector2(1543, 252)
