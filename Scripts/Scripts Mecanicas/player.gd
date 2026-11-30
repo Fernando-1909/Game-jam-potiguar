@@ -13,6 +13,14 @@ const VELOCIDADE_SONHO: float = 76.0
 const PULO_SONHO: float = -395.0
 const MULTIPLICADOR_GRAVIDADE_SONHO: float = 0.40
 
+# Mecanicas exclusivas da Fase 2
+const PULOS_EXTRAS_SONHO: int = 1            # pulo duplo = 1 pulo extra no ar
+const FATOR_PULO_EXTRA: float = 0.9          # o 2o pulo e um pouco mais fraco
+
+const VELOCIDADE_DASH: float = 380.0
+const DURACAO_DASH: float = 0.16
+const COOLDOWN_DASH: float = 0.6
+
 # Parametros do Sistema de Insonia (0 a 100)
 @export var insonia_maxima: int = 100
 @export var ganho_insonia_real: float = 2   # Aumentado (antes era 1)
@@ -23,6 +31,14 @@ var acumulador_tempo_insonia: float = 0.0
 var esta_sonhando_player: bool = false
 var esta_invencivel: bool = false
 var esta_em_knockback: bool = false
+
+# Estado das mecanicas da Fase 2
+var pulos_extras_restantes: int = 0
+var esta_dashando: bool = false
+var dash_disponivel: bool = true             # 1 dash por "voo"; recarrega no chao
+var tempo_dash_restante: float = 0.0
+var cooldown_dash_restante: float = 0.0
+var direcao_dash: float = 1.0
 
 
 # Cores para o preenchimento da barra
@@ -60,11 +76,36 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	_processar_insonia(delta)
 
+	if cooldown_dash_restante > 0.0:
+		cooldown_dash_restante -= delta
+
+	if is_on_floor():
+		pulos_extras_restantes = PULOS_EXTRAS_SONHO
+		dash_disponivel = true
+
+	# Dash (so acordada, so fase 2) - botoes X e K (acao "Dash")
+	if Input.is_action_just_pressed("Dash") and _pode_dar_dash():
+		_iniciar_dash()
+
+	if esta_dashando:
+		tempo_dash_restante -= delta
+		velocity.x = direcao_dash * VELOCIDADE_DASH
+		velocity.y = 0.0  # sem gravidade durante o dash
+		if tempo_dash_restante <= 0.0:
+			_encerrar_dash()
+		move_and_slide()
+		_verificar_colisoes_dano()
+		return
+
 	if not esta_em_knockback:
 		if Input.is_action_just_pressed("Descer") and is_on_floor():
 			_descer_plataforma()
-		elif Input.is_action_just_pressed("Pulo") and is_on_floor():
-			velocity.y = pulo_atual
+		elif Input.is_action_just_pressed("Pulo"):
+			if is_on_floor():
+				velocity.y = pulo_atual
+			elif _pode_pulo_duplo():
+				pulos_extras_restantes -= 1
+				velocity.y = pulo_atual * FATOR_PULO_EXTRA
 
 		var direcao = Input.get_axis("Esquerda", "Direita")
 
@@ -98,6 +139,40 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	_verificar_colisoes_dano()
+
+# --- Mecanicas da Fase 2 ---
+
+func _pode_pulo_duplo() -> bool:
+	return Global.tem_pulo_duplo() \
+		and esta_sonhando_player \
+		and pulos_extras_restantes > 0
+
+func _pode_dar_dash() -> bool:
+	return Global.tem_dash() \
+		and not esta_sonhando_player \
+		and not esta_dashando \
+		and not esta_em_knockback \
+		and dash_disponivel \
+		and cooldown_dash_restante <= 0.0
+
+func _iniciar_dash() -> void:
+	esta_dashando = true
+	dash_disponivel = false
+	tempo_dash_restante = DURACAO_DASH
+	cooldown_dash_restante = COOLDOWN_DASH
+
+	# Dash na direcao pressionada; se nenhuma, na direcao que o sprite olha.
+	var entrada = Input.get_axis("Esquerda", "Direita")
+	if entrada != 0.0:
+		direcao_dash = signf(entrada)
+	else:
+		direcao_dash = -1.0 if SpriteProtagonista.flip_h else 1.0
+
+func _encerrar_dash() -> void:
+	esta_dashando = false
+	velocity.x = direcao_dash * velocidade_atual  # sai do dash sem parar de uma vez
+
+# --- Fim das mecanicas da Fase 2 ---
 
 func esta_obstruido_na_camada(mascara_camada: int) -> bool:
 	if not colisor_player or not colisor_player.shape:
@@ -196,6 +271,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_tree().call_group("fase_atual", "alternar_estado")
 
 func atualizar_modo_sonho(esta_sonhando: bool) -> void:
+	esta_dashando = false  # cancela qualquer dash ao trocar de estado
 	esta_sonhando_player = esta_sonhando
 	if esta_sonhando:
 		velocidade_atual = VELOCIDADE_SONHO
@@ -218,6 +294,7 @@ func tomar_dano(quantidade: int = 33) -> void:
 
 	insonia_atual = clampi(insonia_atual + quantidade, 0, insonia_maxima)
 	esta_invencivel = true
+	esta_dashando = false  # dano interrompe o dash
 	_atualizar_interface_ui()
 
 	if insonia_atual >= insonia_maxima:
